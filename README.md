@@ -1,11 +1,43 @@
 <h1 align="center">Hi 👋, I'm Guilherme Soares da Costa</h1>
 <h3 align="center">Data Analyst | Python • SQL • Power BI | MSc in Data Analytics</h3>
 
-- 🔭 I’m currently working on **Python, Power BI and SQL.**
+🔍 About Me
 
-- 📫 How to reach me **guilherme.costa@msn.com**
+I hold a Master’s degree in Data Analytics, where I developed strong expertise in Python, SQL, and advanced topics such as Machine Learning, Neural Networks, and Big Data Storage.
+During my academic journey, I worked on projects involving data exploration, predictive modeling, and data visualization, gaining hands-on experience in turning raw data into meaningful solutions.
 
-- 📄 Know about my experiences: I hold a Master’s degree in Data Analytics, where I developed a solid expertise in Python, SQL, and advanced concepts such as Big Data Storage, Machine Learning, and Neural Networks. Throughout my master’s program, I worked on diverse projects involving data exploration, predictive modelling, and visualization, gaining hands-on experience in turning complex datasets into meaningful solutions. My professional journey has focused on transforming complex operational and financial data into actionable insights, enhancing process efficiency, reporting accuracy, and strategic decision-making across organizations. [https://www.linkedin.com/in/guilherme-soares-da-costa/](https://www.linkedin.com/in/guilherme-soares-da-costa/)
+Professionally, I have been focused on improving process efficiency, reporting accuracy, and business performance by translating complex datasets into clear, data-driven insights.
+
+🛠️ Skills & Tools
+
+- Programming & Data Analysis: Python, SQL
+
+- Business Intelligence & Visualization: Power BI
+
+- Data Concepts: Data Cleaning, Exploratory Data Analysis (EDA), Predictive Modeling
+
+- Advanced Topics: Machine Learning, Neural Networks, Big Data Storage
+
+🔭 Current Focus
+
+- Data analysis and automation using Python
+
+- Creating interactive dashboards with Power BI
+
+- Querying and modeling data using SQL
+
+📊 Projects
+
+Check my repositories to explore projects related to:
+
+- Data analysis and visualization
+
+- Python notebooks for exploratory and predictive analytics
+
+- Power BI dashboards for business insights
+
+(More projects coming soon 🚀)
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
