@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Guilherme Soares da Costa</h1>
-<h3 align="center">A passionate data analyst</h3>
+<h3 align="center">Data Analyst | Python • SQL • Power BI | MSc in Data Analytics</h3>
 
 - 🔭 I’m currently working on **Python, Power BI and SQL.**
 
